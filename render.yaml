@@ -9,7 +9,7 @@
 # Those addresses are only predictable if each service name is unique on Render.
 services:
   - type: web
-    name: KU24CS1087-user-service
+    name: ku24cs1087-user-service
     runtime: python
     plan: free
     rootDir: user_service
@@ -20,7 +20,7 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
   - type: web
-    name: KU24CS1087-restaurant-service
+    name: ku24cs1087-restaurant-service
     runtime: python
     plan: free
     rootDir: restaurant_service
@@ -31,7 +31,7 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
   - type: web
-    name: KU24CS1087-menu-service
+    name: ku24cs1087-menu-service
     runtime: python
     plan: free
     rootDir: menu_service
@@ -42,9 +42,9 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: RESTAURANT_SERVICE_URL
-        value: https://KU24CS1087-restaurant-service.onrender.com
+        value: https://ku24cs1087-restaurant-service.onrender.com
   - type: web
-    name: KU24CS1087-cart-service
+    name: ku24cs1087-cart-service
     runtime: python
     plan: free
     rootDir: cart_service
@@ -55,9 +55,9 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: MENU_SERVICE_URL
-        value: https://KU24CS1087-menu-service.onrender.com
+        value: https://ku24cs1087-menu-service.onrender.com
   - type: web
-    name: KU24CS1087-order-service
+    name: ku24cs1087-order-service
     runtime: python
     plan: free
     rootDir: order_service
@@ -68,13 +68,13 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: USER_SERVICE_URL
-        value: https://KU24CS1087-user-service.onrender.com
+        value: https://ku24cs1087-user-service.onrender.com
       - key: CART_SERVICE_URL
-        value: https://KU24CS1087-cart-service.onrender.com
+        value: https://ku24cs1087-cart-service.onrender.com
       - key: TRACKING_SERVICE_URL
-        value: https://KU24CS1087-tracking-service.onrender.com
+        value: https://ku24cs1087-tracking-service.onrender.com
   - type: web
-    name: KU24CS1087-payment-service
+    name: ku24cs1087-payment-service
     runtime: python
     plan: free
     rootDir: payment_service
@@ -85,9 +85,9 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: ORDER_SERVICE_URL
-        value: https://KU24CS1087-order-service.onrender.com
+        value: https://ku24cs1087-order-service.onrender.com
   - type: web
-    name: KU24CS1087-tracking-service
+    name: ku24cs1087-tracking-service
     runtime: python
     plan: free
     rootDir: tracking_service
@@ -98,9 +98,9 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: DELIVERY_SERVICE_URL
-        value: https://KU24CS1087-delivery-service.onrender.com
+        value: https://ku24cs1087-delivery-service.onrender.com
   - type: web
-    name: KU24CS1087-delivery-service
+    name: ku24cs1087-delivery-service
     runtime: python
     plan: free
     rootDir: delivery_service
@@ -111,7 +111,7 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
   - type: web
-    name: KU24CS1087-api-gateway
+    name: ku24cs1087-api-gateway
     runtime: python
     plan: free
     rootDir: api_gateway
@@ -122,18 +122,18 @@ services:
       - key: REQUEST_TIMEOUT
         value: "90"
       - key: USER_SERVICE_URL
-        value: https://KU24CS1087-user-service.onrender.com
+        value: https://ku24cs1087-user-service.onrender.com
       - key: RESTAURANT_SERVICE_URL
-        value: https://KU24CS1087-restaurant-service.onrender.com
+        value: https://ku24cs1087-restaurant-service.onrender.com
       - key: MENU_SERVICE_URL
-        value: https://KU24CS1087-menu-service.onrender.com
+        value: https://ku24cs1087-menu-service.onrender.com
       - key: CART_SERVICE_URL
-        value: https://KU24CS1087-cart-service.onrender.com
+        value: https://ku24cs1087-cart-service.onrender.com
       - key: ORDER_SERVICE_URL
-        value: https://KU24CS1087-order-service.onrender.com
+        value: https://ku24cs1087-order-service.onrender.com
       - key: PAYMENT_SERVICE_URL
-        value: https://KU24CS1087-payment-service.onrender.com
+        value: https://ku24cs1087-payment-service.onrender.com
       - key: TRACKING_SERVICE_URL
-        value: https://KU24CS1087-tracking-service.onrender.com
+        value: https://ku24cs1087-tracking-service.onrender.com
       - key: DELIVERY_SERVICE_URL
-        value: https://KU24CS1087-delivery-service.onrender.com
+        value: https://ku24cs1087-delivery-service.onrender.com
